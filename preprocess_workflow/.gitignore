@@ -1,0 +1,8 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 预处理输出
+output/
+result/
